@@ -2,6 +2,7 @@
 ![QR-Code](qr/Der-Computer.png)
 
 ### Aufgabe 1: Das EVA-Prinzip
+![EVA-Prinzip](images/eva.svg)
 
 1. Erkläre das EVA-Prinzip in deinen eigenen Worten.
    - **Eingabe (E)**: 
@@ -25,6 +26,7 @@
 
 ## Einheit 2: Funktion und Zusammenwirken von Computerkomponenten
 
+![PC-Architektur](images/PCarch.svg)
 
 ### Aufgabe 1: Computerkomponenten
 
@@ -32,7 +34,7 @@
    - **Prozessor (CPU)**: 
    - **Arbeitsspeicher (RAM)**: 
    - **Mainboard**: 
-   - **Grafikkarte**: 
+   - **Grafikkarte (GPU)**: 
    - **Laufwerke (HDD/SSD)**: 
    - **Netzteil**: 
    - **Peripheriegeräte**: 
@@ -57,7 +59,7 @@
 
 
 ## Einheit 3: Computer zerlegen, dokumentieren und wieder zusammenbauen
-![PCzerlegen](image/PCzerlegt.jpg)
+![PCzerlegen](images/PCzerlegt.jpg)
 
 ### Aufgabe 1: Zerlegen des Computers
 
@@ -83,6 +85,7 @@
 
 ## Einheit 4: Reflexion und Analogie zu anderen Geräten
 
+![PCPlakat](images/PCplakat.jpg)
 
 ### Aufgabe 1: Plakaterstellung
 

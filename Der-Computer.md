@@ -58,8 +58,7 @@
 
 ## Einheit 3: Computer zerlegen, dokumentieren und wieder zusammenbauen
 
-![PCzerlegen](../blob/main/unterlagen/Der-Computer/image/PCzerlegt.jpg)
-
+![PCzerlegen](https://github.com/FHW-Appel/Moin-MINT/blob/main/unterlagen/Der-Computer/image/PCzerlegt.jpg)
 
 ### Aufgabe 1: Zerlegen des Computers
 

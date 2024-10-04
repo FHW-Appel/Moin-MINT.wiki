@@ -1,5 +1,5 @@
 ## Einheit 1: Die Funktionsweise eines Computers
-
+![QR-Code AB1](/qr/Der-Computer-AB1.png)
 
 ### Aufgabe 1: Das EVA-Prinzip
 
@@ -58,14 +58,14 @@
 
 ## Einheit 3: Computer zerlegen, dokumentieren und wieder zusammenbauen
 
-![PCzerlegen](https://github.com/FHW-Appel/Moin-MINT/blob/main/unterlagen/Der-Computer/image/PCzerlegt.jpg)
+![PCzerlegen](/image/PCzerlegt.jpg)
 
 ### Aufgabe 1: Zerlegen des Computers
 
 1. Bestimme die Verantwortung innerhalb eures Teams:
-   a. Fotodokumentation
-   b. Computer zerlegen
-   c. Notizen 
+   - Fotodokumentation
+   - Computer zerlegen
+   - Notizen 
 
 
 ### Aufgabe 2: Dokumentation

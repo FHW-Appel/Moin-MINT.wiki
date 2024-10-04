@@ -1,5 +1,5 @@
 ## Einheit 1: Die Funktionsweise eines Computers
-![QR-Code AB1](/qr/Der-Computer-AB1.png)
+![QR-Code AB1](qr/Der-Computer-AB1.png)
 
 ### Aufgabe 1: Das EVA-Prinzip
 
@@ -58,7 +58,7 @@
 
 ## Einheit 3: Computer zerlegen, dokumentieren und wieder zusammenbauen
 
-![PCzerlegen](/image/PCzerlegt.jpg)
+![PCzerlegen](image/PCzerlegt.jpg)
 
 ### Aufgabe 1: Zerlegen des Computers
 

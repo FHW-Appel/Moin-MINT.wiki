@@ -58,7 +58,7 @@
 
 ## Einheit 3: Computer zerlegen, dokumentieren und wieder zusammenbauen
 
-![PCzerlegen](../../blob/master/blob/main/unterlagen/Der-Computer/image/PCzerlegt.jpg)
+![PCzerlegen](../blob/main/unterlagen/Der-Computer/image/PCzerlegt.jpg)
 
 
 ### Aufgabe 1: Zerlegen des Computers

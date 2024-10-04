@@ -8,10 +8,33 @@
    inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
-     id="defs9" />
+     id="defs9">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#add8e6;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#ffb6c1;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="139.94748"
+       y1="186.16406"
+       x2="220.94748"
+       y2="186.16406"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
   <sodipodi:namedview
      id="namedview9"
      pagecolor="#ffffff"
@@ -22,7 +45,7 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="2.8284271"
-     inkscape:cx="238.64854"
+     inkscape:cx="238.82532"
      inkscape:cy="103.76792"
      inkscape:window-width="3440"
      inkscape:window-height="1369"
@@ -107,7 +130,7 @@
      fill="#ffb6c1"
      stroke="#007700"
      id="rect5"
-     style="stroke-width:0.999999" />
+     style="stroke-width:0.999999;fill:url(#linearGradient2)" />
   <text
      x="180.3132"
      y="183.43213"

@@ -16,8 +16,9 @@
 
 
 ### Aufgabe 2: Rechnerarchitektur
+![Befehlszyklus](images/befehlszyklus.svg)
 
-1. Zeichne ein einfaches Diagramm, das die grundlegende Architektur eines Computers zeigt. Beschrifte die folgenden Komponenten: Programmspeicher, Programm Counter, Recheneinheit, Datenspeicher.
+1. Beschreibe die grundlegende Architektur und Funktion eines Computers anhand des dargestellten Diagramms.
 
 2. Erkläre den Unterschied zwischen flüchtigem und nicht-flüchtigem Speicher.
 

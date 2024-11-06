@@ -9,10 +9,15 @@
    - **Verarbeitung (V)**: 
    - **Ausgabe (A)**: 
 
-2. Nenne drei Beispiele aus dem Alltag, die das EVA-Prinzip verdeutlichen.
-   - Beispiel 1:
-   - Beispiel 2:
-   - Beispiel 3:
+2. Nenne je ein Gerät, welches für die Eingabe, die Verarbeitung und die Ausgabe zuständig ist. Beispiel:   
+   - Eingabegerät: Tastatur
+   - Hardware zur Verarbeitung: Prozessor
+   - Ausgabegerät: Monitor
+
+3. Nenne drei Beispiele aus dem Alltag, die den Vorgang des EVA-Prinzip verdeutlichen. Beispiel Taschenrechner:
+   - **Eingabe** der Rechnung über die Tasten des Taschenrechnern.
+   - **Berechnung** des Ergebnisses.
+   - **Ausgabe** des Ergebnisses auf dem Display des Taschenrechners.
 
 
 ### Aufgabe 2: Rechnerarchitektur
@@ -31,7 +36,7 @@
 
 ### Aufgabe 1: Computerkomponenten
 
-1. Beschreibe die Funktion der folgenden Computerkomponenten:
+1. Beschreibe die Funktion der folgenden Computerkomponenten in eigenen Worten:
    - **Prozessor (CPU)**: 
    - **Arbeitsspeicher (RAM)**: 
    - **Mainboard**: 
